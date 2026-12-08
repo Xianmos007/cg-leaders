@@ -6,6 +6,10 @@
 <meta name="theme-color" content="#f4f5f3" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0e1412" media="(prefers-color-scheme: dark)">
 <title>Community Groups Leaders</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
 <meta name="claude:search" content="A phone app for church community group leaders. Leaders sign in with a code, take short lessons with quizzes, pick families and people for their group, track new guests, and read a guide and shared materials. Dark green cards, serif headings and a floating pill tab bar, like a mobile training and roster app.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -49,6 +53,9 @@ a{color:var(--accent);text-underline-offset:3px;text-decoration-thickness:1px}
 /* top bar */
 .top{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:56px;padding-top:env(safe-area-inset-top)}
 .eyebrow{font:700 0.75rem/1.3 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--brand-ink)}
+.brandmark{display:flex;align-items:center;gap:10px;min-width:0}
+.cmark{width:30px;height:30px;flex:0 0 auto;display:block;border-radius:8px;box-shadow:var(--sh-1)}
+.cmark svg{display:block;width:100%;height:100%}
 .avatar{width:44px;height:44px;border-radius:50%;border:0;background:var(--brand);color:#fff;font:600 0.9375rem/1 var(--sans);display:grid;place-items:center;box-shadow:var(--sh-1);transition:transform .2s var(--ease)}
 .avatar:active{transform:scale(.94)}
 /* cards */
@@ -239,7 +246,7 @@ hr.soft{border:0;border-top:1px solid var(--line);margin:16px 0}
 <div class="app">
   <div id="status" aria-live="polite"><div class="status-msg muted">Loading…</div></div>
   <div id="main" hidden>
-    <header class="top"><p class="eyebrow">Trinity Community Church</p><button class="avatar" id="av" type="button" aria-label="Account">·</button></header>
+    <header class="top"><div class="brandmark"><span class="cmark"><svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="512" height="512" rx="112" fill="#1d4a3f"/><g fill="#d6eadf"><rect x="124" y="170" width="264" height="104" rx="34"/><rect x="94" y="206" width="66" height="158" rx="30"/><rect x="352" y="206" width="66" height="158" rx="30"/><rect x="120" y="282" width="272" height="80" rx="26"/><rect x="150" y="356" width="24" height="34" rx="7"/><rect x="338" y="356" width="24" height="34" rx="7"/></g><rect x="250" y="288" width="12" height="60" rx="6" fill="#1d4a3f"/><rect x="160" y="276" width="192" height="10" rx="5" fill="#1d4a3f"/></svg></span><p class="eyebrow">Trinity Community Church</p></div><button class="avatar" id="av" type="button" aria-label="Account">·</button></header>
     <main id="view" tabindex="-1"></main>
   </div>
 </div>
